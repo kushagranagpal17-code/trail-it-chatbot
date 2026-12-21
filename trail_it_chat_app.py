@@ -1,5 +1,12 @@
+import os
 import streamlit as st
 from pathlib import Path
+
+try:
+    os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
+except (KeyError, FileNotFoundError):
+    # Allows local development to use an existing environment variable or .env setup.
+    pass
 
 from trail_it_rag import ask_trail_it
 
