@@ -1,6 +1,8 @@
-# LangChain Core
+# LangChain
 langchain
 langchain-core
+langchain-community
+faiss-cpu
 
 # OpenAI Integration
 langchain-openai
