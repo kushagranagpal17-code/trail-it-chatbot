@@ -33,4 +33,8 @@ streamlit
 
 # Scrapping
 beautifulsoup4
+playwright
+
+
+
 
